@@ -10,7 +10,7 @@ import checkoutRouter from './routes/checkout.js';
 import paymentRouter from './routes/payment.js';
 import ordersRouter from './routes/orders.js';
 import { register, httpRequestsTotal, httpRequestDuration } from './metrics.js';
-import { logEvent } from './logger.js';
+import { logEvent } from './logger.js'; // cmment 
 
 const app = express();
 app.use(cors());
